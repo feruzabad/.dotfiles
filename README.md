@@ -26,3 +26,4 @@ The deployed paths are symlinks. Edit the canonical files under `agents/` and `s
 | Skill | Description |
 | --- | --- |
 | `macos-install` | Installs and upgrades macOS software without Homebrew, using Docker for one-offs and versioned installs under `~/.local/share`. |
+| `proofreading` | Proofreads prose while preserving the author's voice: facts first, cuts padding and LLM clichés, returns edits as diffs. |
